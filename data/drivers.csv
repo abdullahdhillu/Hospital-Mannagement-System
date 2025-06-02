@@ -1,0 +1,6 @@
+driverId,firstName,lastName,gender,age,mobNumber,address,licenseNumber,idle?
+1,Ahmed,Khan,M,50,+918639488230,23-D^ Behind Packages Mall``Lahore`Punjab`54000`Pakistan,PK-LHR-1320123456,N
+2,Bilal,Hassan,M,33,+918824938422,28-D^ Ferozepur Rd`Model Town`Lahore`Punjab`54700`Pakistan,PK-LHR-9982747363,Y
+3,Tariq,Mehmood,M,33,+91876543212,Shahrah-e-Faisal^ PECHS`Block 6`Karachi`Sindh`75400`Pakistan,PK-KHI-1234567891,Y
+4,Saad,Nasir,M,32,+918379302749,Gulistan-e-Johar`Block 15`Karachi`Sindh`75290`Pakistan,PK-KHI-1204845030,Y
+

@@ -1,0 +1,7 @@
+firstName,lastName,gender,age,mobNumber,address,type,left?,reasonForLeaving(ifLeft)
+Ayesha,Khan,F,24,+92xxxxxxxxxx,Gulberg` Block D` Lahore` Punjab,Travel Nurse,N,NA
+Ali,Raza,M,28,+92xxxxxxxxxx,Model Town` Block C` Lahore` Punjab,Compounder,N,NA
+Imran,Malik,M,23,+92xxxxxxxxxx,Bahria Town` Phase 7` Rawalpindi` Punjab,LPN,N,NA
+Fahad,Sheikh,M,24,+92xxxxxxxxxx,Clifton` Block 5` Karachi` Sindh,Med-surgical,N,NA
+Usman,,M,26,+92xxxxxxxxx,F-10 Markaz` Sector F` Islamabad` Capital,ERN,N,NA
+Omar,Hassan,M,26,+92xxxxxxxxxx,North Nazimabad` Block H` Karachi` Sindh,Oncology,N,NA

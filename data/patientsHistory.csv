@@ -1,0 +1,15 @@
+firstName,lastName,gender,age,mobileNumber,address,height,weight,wasHospitalized?,stillAlive(ifHospitalized)?,discharged(ifHospitalized)?
+Ahmed,Khan,M,68,+92xxxxxxxxxx,23-D^ Shadman Rd``Lahore`Punjab`54000`Pakistan,165,130,Y,Y,N
+Amina,Siddiqui,F,35,+92xxxxxxxxxx,62^ Gulshan-e-Iqbal``Karachi`Sindh`75300`Pakistan,160,110,N,Y,N
+Hassan,Raza,M,39,+92xxxxxxxxxx,633-C^ Blue Area`G-7 Markaz`Islamabad`Capital`44000`Pakistan,178,150,N,Y,N
+Ali,Nasir,M,12,+928776493058,128-D^ F-11 Sector``Islamabad`Capital`44000`Pakistan,179,140,Y,Y,N
+Rehan,Malik,M,10,+929378409294,29-D^ DHA Phase 5``Karachi`Sindh`75500`Pakistan,180,140,N,Y,N
+Umar,Farooqi,M,35,+92xxxxxxxxxx,11-A^ I-8 Markaz`Main Road`Islamabad`Capital`44000`Pakistan,170,130,Y,N,Y
+Zainab,,F,16,+923398875564,62^ Johar Town``Lahore`Punjab`54090`Pakistan,160,110,Y,Y,N
+Farah,Arif,F,44,+928763974993,8-A^ PAF Colony``Multan`Punjab`60000`Pakistan,159,134,Y,Y,Y
+Omar,,M,33,+928876389406,23-D^ Gulberg III``Lahore`Punjab`54660`Pakistan,168,130,N,Y,N
+Salman,Bukhari,M,45,+928838492048,23^ Bahria Town^ Civic Center``Rawalpindi`Punjab`46220`Pakistan,180,150,N,Y,N
+Kamran,Abbasi,M,24,+928753964875,23-D^ PECHS Block 6``Karachi`Sindh`75400`Pakistan,159,110,N,Y,N
+Bashir,,M,88,+927456493023,ABC Street`F-8 Sector`Islamabad`Capital`44000`Pakistan,164,120,Y,Y,N
+Sajjad,Pathan,M,32,+928893029382,ABC Street``Hyderabad`Sindh`71000`Pakistan,176,145,N,Y,N
+Abdul,Sattar,M,34,+92XXXXXXXXXX,23-D^ Satellite Town`Main Blvd^ 223-A`Rawalpindi`Punjab`46000`Pakistan,178,140,N,Y,N

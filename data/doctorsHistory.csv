@@ -1,0 +1,30 @@
+firstName,lastName,gender,age,mobNumber,address,type,left?,reasonForLeaving(ifLeft)
+Ahmed,Khan,M,43,+918765908974,143^ Municipal Indl Estate^ Gulberg``Lahore`Punjab`400018`Pakistan,Cardiologist,N,NA
+Ayesha,Siddiqui,F,28,+917645903894,23-D^ Johar Town``Lahore`Punjab`400011`Pakistan,Physician,N,NA
+Hina,Malik,F,29,+918930281749,143^ Municipal Indl Estate^ Gulberg``Lahore`Punjab`400018`Pakistan,Cardiologist,N,NA
+Danish,Qureshi,M,44,+919248930238,23-D^ Johar Town``Lahore`Punjab`400011`Pakistan,Psychatrist,N,NA
+Usman,Sheikh,M,38,+912849302394,143^ Municipal Indl Estate^ Gulberg``Lahore`Punjab`400018`Pakistan,Neurologist,N,NA
+Bilal,Shah,M,29,+926457893028,23-D^ Johar Town``Lahore`Punjab`400011`Pakistan,Physician,Y,Changing his hometown.
+Hamza,Ahmed,M,32,+912394048304,23-D^ Johar Town``Lahore`Punjab`400011`Pakistan,Psychatrist,N,NA
+Mehwish,Ahmed,F,44,+919204049034,143^ Municipal Indl Estate^ Gulberg``Lahore`Punjab`400018`Pakistan,Cardiologist,N,NA
+Zainab,Sheikh,F,29,+913489998309,23-D^ Johar Town``Lahore`Punjab`400011`Pakistan,Psychatrist,N,NA
+Salman,Ali,M,45,+918907837486,143^ Municipal Indl Estate^ Gulberg``Lahore`Punjab`400018`Pakistan,Psychatrist,N,NA
+Faizan,Nawaz,M,29,+912233497837,23-D^ Johar Town``Lahore`Punjab`400011`Pakistan,Neurologist,N,NA
+Nimra,Bashir,F,29,+919086748935,143^ Municipal Indl Estate^ Gulberg``Lahore`Punjab`400018`Pakistan,Physician,N,NA
+Hassan,Zahid,M,30,+919987998859,23-D^ Johar Town``Lahore`Punjab`400011`Pakistan,Physician,N,NA
+Sana,Kazmi,F,32,+919999884758,143^ Municipal Indl Estate^ Gulberg``Lahore`Punjab`400018`Pakistan,ENT,N,NA
+Ali,Murtaza,M,34,+919999883748,23-D^ Johar Town``Lahore`Punjab`400011`Pakistan,ENT,N,NA
+Faisal,Shah,M,39,+912347893048,143^ Municipal Indl Estate^ Gulberg``Lahore`Punjab`400018`Pakistan,Neurologist,N,NA
+Talha,Iqbal,M,30,+912647893047,23-D^ Johar Town``Lahore`Punjab`400011`Pakistan,Dermatologist,N,NA
+Zeeshan,Mallick,M,44,+911278903748,143^ Municipal Indl Estate^ Gulberg``Lahore`Punjab`400018`Pakistan,Dentist,N,NA
+Adnan,Mallick,M,49,+918038495839,23-D^ Johar Town``Lahore`Punjab`400011`Pakistan,Dermatologist,N,NA
+Kinza,Javed,F,39,+912389475683,143^ Municipal Indl Estate^ Gulberg``Lahore`Punjab`400018`Pakistan,Dermatologist,N,NA
+Imran,Akhtar,M,29,+919847583027,23-D^ Johar Town``Lahore`Punjab`400011`Pakistan,Surgeon,N,NA
+Waqar,Mughal,M,32,+912983746590,143^ Municipal Indl Estate^ Gulberg``Lahore`Punjab`400018`Pakistan,ENT,N,NA
+Kashif,Chaudhry,M,39,+910937548903,23-D^ Johar Town``Lahore`Punjab`400011`Pakistan,Surgeon,N,NA
+Saad,Javed,M,30,+913408759394,143^ Municipal Indl Estate^ Gulberg``Lahore`Punjab`400018`Pakistan,Surgeon,N,NA
+Mahnoor,Gupta,M,19,+913490000048,23-D^ Johar Town``Lahore`Punjab`400011`Pakistan,Dentist,N,NA
+Danyal,Bashir,M,35,+915839782938,23-D^ Johar Town``Lahore`Punjab`400011`Pakistan,Cardiologist,Y,Suspended for prescribing critically harmful drugs unnecessarily.
+Adeel,Gupta,M,39,+913490000048,23-D^ Johar Town``Lahore`Punjab`400011`Pakistan,Surgeon,Y,Shifting abroad.
+Asad,Rehman,M,56,+919988998878,143^ Municipal Indl Estate^ Gulberg``Lahore`Punjab`400018`Pakistan,Dentist,N,NA
+Aleena,Yousuf,M,34,+912938883904,23-D^ Johar Town``Lahore`Punjab`400011`Pakistan,Dermatologist,N,NA

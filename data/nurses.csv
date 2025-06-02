@@ -1,0 +1,7 @@
+nurseId,firstName,lastName,gender,age,mobNumber,address,type
+1,Ayesha,Khan,F,24,+92xxxxxxxxxx,Gulberg` Block D` Lahore` Punjab``,Travel Nurse
+2,Ali,Raza,M,28,+92xxxxxxxxxx,Model Town` Block C` Lahore` Punjab``,Compounder
+3,Imran,Malik,M,23,+92xxxxxxxxxx,Bahria Town` Phase 7` Rawalpindi` Punjab``,LPN
+4,Fahad,Sheikh,M,24,+92xxxxxxxxxx,Clifton` Block 5` Karachi` Sindh``,Med-surgical
+5,Usman,,M,26,+92xxxxxxxxx,F-10 Markaz` Sector F` Islamabad` Capital``,ERN
+6,Omar,Hassan,M,26,+92xxxxxxxxxx,North Nazimabad` Block H` Karachi` Sindh``,Oncology
